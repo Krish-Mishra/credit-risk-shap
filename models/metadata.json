@@ -1,0 +1,58 @@
+{
+  "best_model": "LightGBM (Regularised, Calibrated)",
+  "cv_summary": [
+    {
+      "model": "LogReg (Balanced Baseline)",
+      "cv_roc_auc": 0.8563,
+      "cv_pr_auc": 0.3845,
+      "oof_brier": 0.1446
+    },
+    {
+      "model": "LightGBM (Regularised, Calibrated)",
+      "cv_roc_auc": 0.8652,
+      "cv_pr_auc": 0.4011,
+      "oof_brier": 0.0492
+    },
+    {
+      "model": "LightGBM (Balanced Weights)",
+      "cv_roc_auc": 0.8646,
+      "cv_pr_auc": 0.4021,
+      "oof_brier": 0.134
+    },
+    {
+      "model": "LightGBM + SMOTE (Inside CV)",
+      "cv_roc_auc": 0.8582,
+      "cv_pr_auc": 0.3878,
+      "oof_brier": 0.0508
+    }
+  ],
+  "test_roc_auc": 0.8662,
+  "test_pr_auc": 0.4044,
+  "test_brier": 0.0488,
+  "default_rate": 0.067,
+  "cost_fn_inr": 100000,
+  "cost_fp_inr": 10000,
+  "optimal_threshold": 0.085,
+  "default_cutoff_metrics": {
+    "threshold": 0.5,
+    "precision": 0.5835,
+    "recall": 0.1868,
+    "tp": 374,
+    "fp": 267,
+    "fn": 1628,
+    "tn": 27610,
+    "expected_loss_inr": 165470000
+  },
+  "optimal_cutoff_metrics": {
+    "threshold": 0.085,
+    "precision": 0.2464,
+    "recall": 0.7343,
+    "tp": 1470,
+    "fp": 4496,
+    "fn": 532,
+    "tn": 23381,
+    "expected_loss_inr": 98160000
+  },
+  "cost_reduction_inr": 67310000,
+  "cost_reduction_pct": 40.68
+}
